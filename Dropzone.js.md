@@ -1,4 +1,9 @@
-![DropZone](https://www.dropzonejs.com/#usage)
+[DropZone 공식 사이트](https://www.dropzonejs.com/#usage)
+
+[DropZone GitLab](https://gitlab.com/meno/dropzone)
+
+[DropZone Wiki](https://gitlab.com/meno/dropzone/wikis/home)
+
 <img alt="Dropzone.js" src="http://www.dropzonejs.com/images/new-logo.svg" />
 
 Dropzone.js is a light weight JavaScript library that turns an HTML element into a dropzone.
